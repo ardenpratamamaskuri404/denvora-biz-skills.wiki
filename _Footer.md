@@ -1,1 +1,1 @@
-denvora-biz-skills v2.0.0 • MIT License • [Repository](https://github.com/ardenpratamamaskuri404/denvora-biz-skills) • [Releases](https://github.com/ardenpratamamaskuri404/denvora-biz-skills/releases)
+denvora-biz-skills v2.0.2 • MIT License • [Repository](https://github.com/ardenpratamamaskuri404/denvora-biz-skills) • [Releases](https://github.com/ardenpratamamaskuri404/denvora-biz-skills/releases)
